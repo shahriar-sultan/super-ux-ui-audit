@@ -4,6 +4,8 @@ All notable changes to Super UX UI Audit. Version 0.1.0 was built in three phase
 
 ## Unreleased
 
+- Portuguese (pt-BR) translation of the report template (`assets/report-template.pt.md`), with a "when it's NOT a problem" guard section.
+
 ## 0.1.0 — 2026-12-09
 
 ### Phase 1 — SaaS and web apps (128 rounds)
